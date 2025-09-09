@@ -1,0 +1,104 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 50px;
+  background: rgba(15, 15, 20, 0.85); /* Dark Glass */
+  backdrop-filter: blur(12px);
+  color: #f1f1f1;
+  font-family: "Poppins", sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+/* Logo */
+.nav-logo h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #00d8ff;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-logo h2:hover {
+  color: #ff6bcb;
+}
+
+/* Search */
+.nav-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-search input {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  outline: none;
+  font-size: 14px;
+  background: #1e1e26;
+  color: #fff;
+  transition: 0.3s;
+  width: 240px;
+}
+
+.nav-search input:focus {
+  border-color: #00d8ff;
+  box-shadow: 0 0 8px rgba(0, 216, 255, 0.6);
+}
+
+.nav-search button {
+  padding: 8px 16px;
+  border: none;
+  background: linear-gradient(135deg, #00d8ff, #ff6bcb);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+  color: #fff;
+}
+
+.nav-search button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 216, 255, 0.5);
+}
+
+/* Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #f1f1f1;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00d8ff;
+  text-shadow: 0 0 8px #00d8ff;
+}
+
+/* Avatar */
+.nav-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #00d8ff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-avatar:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 12px rgba(0, 216, 255, 0.7);
+}
